@@ -1,0 +1,103 @@
+#  _  __     _ ____   ___  ____
+# | |/ /__ _(_|___ \ / _ \| ___|
+# | ' // _` | | __) | (_) |___ \
+# | . | (_| | |/ __/ \__, |___) |
+# |_|\_\__,_|_|_____|  /_/|____/
+#
+
+glitches-enabled: true
+# disabled-glitches:
+#   - DUPE
+#   - CRASH
+disabled-glitches: []
+
+#      _
+#   __| |_   _ _ __   ___
+#  / _` | | | | '_ \ / _ \
+# | (_| | |_| | |_) |  __/
+#  \__,_|\__,_| .__/ \___|
+#             |_|
+
+dupe-blacklist:
+  - BEDROCK
+  - DRAGON_EGG
+  - SHULKER_BOX
+  - NETHERITE_BLOCK
+  - ENCHANTED_GOLDEN_APPLE
+  - HEAVY_CORE
+  - MACE
+  - NETHERITE_SWORD
+  - DIAMOND_SWORD
+  - IRON_SWORD
+  - GOLD_SWORD
+  - COPPER_SWORD
+  - STONE_SWORD
+  - WOODEN_SWORD
+  - NETHER_STAR
+
+# How many extra items Dupe creates (normal roll). Double-dupe creates 2x this
+dupe-multiplier: 1
+
+# Cooldown Settings (in seconds)
+cooldowns:
+  CRASH: 120
+  REDSTONE: 30
+  DREAM: 300
+  DUPE: 1500
+  INVENTORY: 600
+  ITEM: 90
+  HEROBRINE: 240
+  VIRUS: 90
+  FAKEBLOCK: 300
+  FREEZE: 90
+  EFFECT: 240
+  IMMUNITY: 300
+  TELEPORT: 15
+  GLIDE: 20
+  INVISIBILITY: 120
+  DIFFUSER: 600
+  MORPH: 600
+  HORSETAMER: 180
+  DASH: 30
+  SHULKER: 10
+  REWIND: 240
+  XRAY: 240
+  HYPNOSIS: 240
+  TELEKINESIS: 180
+  RAYCAST: 120
+  SOUL_SPLITTER: 300
+  CALAMITY: 600
+  ANTI_GLITCH: 900
+  CORRUPTED_CLOAK: 0
+  MACE_OF_MALFUNCTION: 0
+
+  CRASH: 120
+  REDSTONE: 30
+  DREAM: 300
+  DUPE: 1500
+  INVENTORY: 600
+  ITEM: 90
+  HEROBRINE: 240
+  VIRUS: 90
+  FAKEBLOCK: 300
+  FREEZE: 90
+  EFFECT: 240
+  IMMUNITY: 300
+  TELEPORT: 15
+  GLIDE: 20
+  INVISIBILITY: 120
+  DIFFUSER: 600
+  MORPH: 600
+  HORSETAMER: 180
+  DASH: 30
+  SHULKER: 10
+  REWIND: 240
+  XRAY: 240
+  HYPNOSIS: 240
+  TELEKINESIS: 180
+  RAYCAST: 120
+  SOUL_SPLITTER: 300
+  CALAMITY: 600
+  ANTI_GLITCH: 900
+  CORRUPTED_CLOAK: 0
+  MACE_OF_MALFUNCTION: 0

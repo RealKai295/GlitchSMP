@@ -1,0 +1,24 @@
+name: GlitchSMP
+version: 1.0.0
+main: com.glitchsmp.plugin.GlitchSMPPlugin
+api-version: '1.21'
+author: Kai295
+description: Active glitch abilities for GlitchSMP S2.
+softdepend: [WorldGuard]
+
+commands:
+  glitch:
+    description: Admin commands for managing glitches
+    aliases: [gl, glt]
+    permission: glitchsmp.admin
+    usage: /glitch [give|gui|clear|cooldown|list|reload|apply|remove]
+  withdraw:
+    description: Withdraw a bound glitch back into your inventory
+    aliases: [wd]
+    usage: /withdraw [1/2]
+  trust:
+    description: Trust a player so your glitches will not affect them
+    usage: /trust <player>
+  untrust:
+    description: Remove a player from your trust list
+    usage: /untrust <player>
