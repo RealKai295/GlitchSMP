@@ -10,6 +10,7 @@ import com.glitchsmp.plugin.gui.GlitchAdminGUI;
 import com.glitchsmp.plugin.listeners.GlitchCombatListener;
 import com.glitchsmp.plugin.listeners.GlitchUseListener;
 import com.glitchsmp.plugin.listeners.SpecialItemsListener;
+import org.bstats.bukkit.Metrics;
 import org.bukkit.Location;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
@@ -92,6 +93,8 @@ public final class GlitchSMPPlugin extends JavaPlugin {
 
         this.hudTask = new ActionBarHUD(this);
         this.hudTask.runTaskTimer(this, 0L, 10L);
+
+        new Metrics(this, 36136);
 
         getLogger().info("====================================");
         getLogger().info(" GlitchSMP Plugin Enabled Successfully!");
